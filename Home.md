@@ -13,6 +13,14 @@ The user is greeted with a menu when the program starts. They select their optio
 
 ![Screenshot 2022-10-26 at 23 20 36](https://user-images.githubusercontent.com/50531317/198149514-6855117b-9ec9-4672-be21-a8a2bdb536bc.png)
 
+If the user enters an invalid input for the main menu (or any of the menus) 
+
+![Screenshot 2022-10-27 at 00 02 24](https://user-images.githubusercontent.com/50531317/198154743-350d32c3-dc80-429b-b169-abb1c0f9416b.png)
+
+It will output an error message which then they have to press enter to try again
+
+![Screenshot 2022-10-27 at 00 00 51](https://user-images.githubusercontent.com/50531317/198154658-a2666f85-bb75-43a5-bb0d-1d2e89cb4868.png)
+
 # Add song
 The user can add a song by entering the artist followed by the name and playcount. The separator will be '-'. 
 
