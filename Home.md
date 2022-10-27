@@ -1,4 +1,4 @@
-# This wiki contains all information about my song manager
+# This wiki contains all information about my song manager (src/song)
 Assignment brief - https://github.com/BNU-CO452/Java-Apps/wiki/CW1
 
 **Features**
